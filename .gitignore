@@ -1,0 +1,10 @@
+# Ignore virtual environment and local cache
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.env
+.DS_Store
+
+# Ignore Gradio cache and Ollama temp data
+gradio_cached_examples/
