@@ -1,0 +1,7 @@
+Vineeth Kumar — MS in Artificial Intelligence / Business Analytics
+- Python, SQL, Pandas, Scikit-Learn, Tableau, Excel
+- Mechanical/FEA coursework: Strength of Materials, Fluid Mechanics, FEA, stress analysis
+- Internship: Finite Element Design Engineer @ Power Mech Projects
+- Projects: Sentiment analysis (VADER/TextBlob), ResumeRAG mini app, sales dashboard in Excel
+- Awards: Top 5 poster at grad research day
+- Soft skills: stakeholder communication, teamwork, presentations

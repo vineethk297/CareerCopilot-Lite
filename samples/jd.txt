@@ -1,0 +1,9 @@
+Data Analyst Intern — Spotify (Summer)
+Responsibilities:
+- Analyze user behavior and content trends; build dashboards to track KPIs
+- Write SQL to pull big datasets; clean/transform in Python
+- Present insights to product & marketing stakeholders
+
+Preferred:
+- Python, SQL, Tableau/Power BI, statistics
+- Communication skills; internship or project experience with real data
